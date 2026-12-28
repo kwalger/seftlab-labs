@@ -1,6 +1,6 @@
 # SEFT Lab Labs
 
-قوالب تمارين تفاعلية مفتوحة من مبادرة **SEFT Lab** التعليمية العربية المجانية على [seftlab.com](https://seftlab.com) من الزرقاء، الأردن.
+قوالب تمارين تفاعلية مفتوحة من مبادرة **SEFT Lab** التعليمية العربية المجانية غير الربحية على [seftlab.com](https://seftlab.com) من الزرقاء، الأردن.
 
 المنصة تعرض حاليًا **185 درسًا تطبيقيًا** (80 بايثون + 45 SQL + 60 محاسبة) و**21 مشروعًا**، مجانًا وبلا إعلانات. إصدار الشهادات الرسمية مغلق حاليًا، والمنصة لا تحمل اعتمادًا جامعيًا أو رسميًا، ولا تعد بوظيفة.
 
@@ -24,7 +24,7 @@ python3 -m unittest discover -s tests -v
 
 # SEFT Lab Labs (English)
 
-Open interactive exercise templates from **SEFT Lab**, a free Arabic hands-on learning initiative at [seftlab.com](https://seftlab.com), based in Zarqa, Jordan.
+Open interactive exercise templates from **SEFT Lab**, a free non-profit Arabic hands-on learning initiative at [seftlab.com](https://seftlab.com), based in Zarqa, Jordan.
 
 The platform currently offers **185 hands-on lessons** (80 Python + 45 SQL + 60 Accounting) and **21 projects**, free with no ads. Official certificate issuance is currently closed; the platform holds no university or official accreditation and makes no job promise.
 
