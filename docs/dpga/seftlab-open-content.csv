@@ -1,0 +1,4 @@
+id,track,title_ar,objective_ar,prompt_ar,license,source_url
+python-first-exercise,Python,أول تمرين بايثون,أول نجاح عملي خلال دقيقتين والفرق بين النص والرقم,اطبع رسالة ترحيب باستخدام print وشاهد النتيجة فورًا,CC BY 4.0,https://seftlab.com/start
+sql-first-exercise,SQL,أول تمرين SQL,سؤال حقيقي على جدول حقيقي الشكل من أول تمرين,اعرض أسماء العملاء من مدينة واحدة فقط باستخدام SELECT مع WHERE,CC BY 4.0,https://seftlab.com/start
+accounting-first-exercise,Accounting,أول تمرين محاسبة,فهم أن كل عملية لها طرفان متساويان قبل حفظ أي تعريف,سجل قيد شراء بضاعة نقدًا ووازن المدين والدائن,CC BY 4.0,https://seftlab.com/start

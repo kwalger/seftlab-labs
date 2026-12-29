@@ -1,0 +1,34 @@
+{
+  "name": "SEFT Lab open educational content export",
+  "license": "CC BY 4.0",
+  "attribution": "SEFT Lab — seftlab.com",
+  "records": [
+    {
+      "id": "python-first-exercise",
+      "track": "Python",
+      "title_ar": "أول تمرين بايثون",
+      "objective_ar": "أول نجاح عملي خلال دقيقتين والفرق بين النص والرقم",
+      "prompt_ar": "اطبع رسالة ترحيب باستخدام print وشاهد النتيجة فورًا",
+      "license": "CC BY 4.0",
+      "source_url": "https://seftlab.com/start"
+    },
+    {
+      "id": "sql-first-exercise",
+      "track": "SQL",
+      "title_ar": "أول تمرين SQL",
+      "objective_ar": "سؤال حقيقي على جدول حقيقي الشكل من أول تمرين",
+      "prompt_ar": "اعرض أسماء العملاء من مدينة واحدة فقط باستخدام SELECT مع WHERE",
+      "license": "CC BY 4.0",
+      "source_url": "https://seftlab.com/start"
+    },
+    {
+      "id": "accounting-first-exercise",
+      "track": "Accounting",
+      "title_ar": "أول تمرين محاسبة",
+      "objective_ar": "فهم أن كل عملية لها طرفان متساويان قبل حفظ أي تعريف",
+      "prompt_ar": "سجل قيد شراء بضاعة نقدًا ووازن المدين والدائن",
+      "license": "CC BY 4.0",
+      "source_url": "https://seftlab.com/start"
+    }
+  ]
+}
